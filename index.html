@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kyohei Yazawa (Naitsuku) - Musical Instruments Creator & Software Engineer">
+    <title>Kyohei Yazawa | Naitsuku Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="nav-container">
+                <a href="#" class="logo">Naitsuku</a>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <h1 class="hero-title">Kyohei Yazawa</h1>
+            <p class="hero-tagline">「ないならつくる」</p>
+            <p class="hero-description">Musical Instruments Creator / Software Engineer</p>
+            <p class="hero-theme">2025 Theme: Break comfort zone!</p>
+            <div class="hero-links">
+                <a href="https://naitsuku.hatenablog.com/" target="_blank" class="btn">Blog</a>
+                <a href="https://twitter.com/nainara_tsukuru" target="_blank" class="btn btn-outline">X (Twitter)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>プロフィール</h3>
+                    <p><strong>現職:</strong> Roland Corporation - ソフトウェアエンジニア</p>
+                    <p>電子楽器の開発と組み込みシステムを専門としています。「存在しないものは自分で作る」というメイカー精神のもと、カスタム電子楽器や様々なハードウェアプロジェクトに取り組んでいます。</p>
+
+                    <h3>Philosophy</h3>
+                    <p class="philosophy">「ないならつくる」(If it doesn't exist, create it)</p>
+                    <p>既製品を購入するのではなく、自分で作ることで学び、成長することを大切にしています。シンプルで軽量、機能性を重視したデザインを心がけています。</p>
+                </div>
+                <div class="about-skills">
+                    <h3>Technical Skills</h3>
+                    <ul class="skills-list">
+                        <li>組み込みシステム開発</li>
+                        <li>PCB設計 (KiCad)</li>
+                        <li>3Dモデリング (Fusion360)</li>
+                        <li>ファームウェア開発</li>
+                        <li>AVRマイコン</li>
+                        <li>音声処理・FM合成</li>
+                        <li>センサー統合</li>
+                        <li>ハードウェアプロトタイピング</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Project</h2>
+            <div class="project-featured">
+                <div class="project-image">
+                    <div class="project-placeholder">YWinth</div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">YWinth - 電子管楽器</h3>
+                    <p class="project-date">2018年12月 - 2021年1月</p>
+                    <p class="project-description">
+                        管楽器への憧れから独自に開発した電子管楽器。管楽器のような形状で、鍵盤に触れて息を吹き込むことで電子音を奏でます。
+                        T-SQUAREが使用するAKAI EWIにインスパイアされ、学習の一環として制作しました。
+                    </p>
+
+                    <h4>技術スタック</h4>
+                    <ul class="tech-stack">
+                        <li><strong>音源:</strong> Yamaha YMF825 FMシンセサイザーモジュール</li>
+                        <li><strong>マイコン:</strong> Atmel AVR ATmega1284P-AU (8-bit)</li>
+                        <li><strong>ブレスセンサー:</strong> 気圧センサー LPS22HB</li>
+                        <li><strong>鍵盤:</strong> 静電容量式タッチセンサー（RC回路の過渡応答を利用）</li>
+                        <li><strong>設計ツール:</strong> KiCad (基板設計), Fusion360 (3Dモデリング)</li>
+                    </ul>
+
+                    <h4>成果</h4>
+                    <ul class="achievements">
+                        <li>小川ミニメイカーフェアで展示、好評を得る</li>
+                        <li>ファームウェアと基板データをGitHubでオープンソース公開</li>
+                        <li>音色・運指をカスタマイズ可能なPC用アプリケーションも開発</li>
+                    </ul>
+
+                    <div class="project-links">
+                        <a href="https://www.youtube.com/watch?v=yLD-crLn37I" target="_blank" class="btn">YouTube Demo</a>
+                        <a href="https://naitsuku.hatenablog.com/entry/2018/12/08/153041" target="_blank" class="btn btn-outline">詳細を読む</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog">
+        <div class="container">
+            <h2 class="section-title">Blog Posts</h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <h3>電子管楽器 YWinthのファームウェア・基板データの公開</h3>
+                    <p class="blog-date">2021年1月10日</p>
+                    <p class="blog-excerpt">YWinthプロジェクトのファームウェアソースコードと基板データを公開しました。</p>
+                    <a href="https://naitsuku.hatenablog.com/" target="_blank" class="read-more">続きを読む →</a>
+                </article>
+
+                <article class="blog-card">
+                    <h3>たのしい電子管楽器のつくりかた</h3>
+                    <p class="blog-date">2018年12月8日</p>
+                    <p class="blog-excerpt">電子管楽器YWinthの製作過程と動作原理について詳しく解説しています。</p>
+                    <a href="https://naitsuku.hatenablog.com/entry/2018/12/08/153041" target="_blank" class="read-more">続きを読む →</a>
+                </article>
+
+                <article class="blog-card">
+                    <h3>ウェブサイトを始めました。</h3>
+                    <p class="blog-date">2015年12月5日</p>
+                    <p class="blog-excerpt">プロジェクトやソフトウェアを自由に共有するため、個人サイトを開設しました。</p>
+                    <a href="https://naitsuku.hatenablog.com/" target="_blank" class="read-more">続きを読む →</a>
+                </article>
+
+                <article class="blog-card">
+                    <h3>Amazonで売られてる安いユニバーサル基板の品質について</h3>
+                    <p class="blog-date">2015年10月4日</p>
+                    <p class="blog-excerpt">安価なユニバーサル基板の品質をレビューしました。</p>
+                    <a href="https://naitsuku.hatenablog.com/" target="_blank" class="read-more">続きを読む →</a>
+                </article>
+            </div>
+            <div class="blog-more">
+                <a href="https://naitsuku.hatenablog.com/" target="_blank" class="btn">すべての記事を見る</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact & Links</h2>
+            <div class="contact-links">
+                <a href="https://naitsuku.hatenablog.com/" target="_blank" class="contact-card">
+                    <h3>Blog</h3>
+                    <p>ないならつくる</p>
+                    <span class="link-arrow">→</span>
+                </a>
+
+                <a href="https://twitter.com/nainara_tsukuru" target="_blank" class="contact-card">
+                    <h3>X (Twitter)</h3>
+                    <p>@nainara_tsukuru</p>
+                    <span class="link-arrow">→</span>
+                </a>
+
+                <a href="https://www.linkedin.com/in/kyohei-yazawa-135354361/" target="_blank" class="contact-card">
+                    <h3>LinkedIn</h3>
+                    <p>Kyohei Yazawa</p>
+                    <span class="link-arrow">→</span>
+                </a>
+
+                <a href="https://github.com/naitsuku" target="_blank" class="contact-card">
+                    <h3>GitHub</h3>
+                    <p>Open Source Projects</p>
+                    <span class="link-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Kyohei Yazawa (Naitsuku). All rights reserved.</p>
+            <p class="footer-tagline">「ないならつくる」- If it doesn't exist, create it</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
