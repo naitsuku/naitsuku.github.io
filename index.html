@@ -13,12 +13,19 @@
         <nav>
             <div class="nav-container">
                 <a href="#" class="logo">Naitsuku</a>
-                <ul class="nav-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#blog">Blog</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
+                <div class="nav-right">
+                    <ul class="nav-links">
+                        <li><a href="#about" data-en="About" data-ja="About">About</a></li>
+                        <li><a href="#projects" data-en="Projects" data-ja="Projects">Projects</a></li>
+                        <li><a href="#blog" data-en="Blog" data-ja="Blog">Blog</a></li>
+                        <li><a href="#contact" data-en="Contact" data-ja="Contact">Contact</a></li>
+                    </ul>
+                    <button id="lang-toggle" class="lang-toggle" aria-label="Language Toggle">
+                        <span class="lang-option" data-lang="ja">JP</span>
+                        <span class="lang-separator">/</span>
+                        <span class="lang-option" data-lang="en">EN</span>
+                    </button>
+                </div>
             </div>
         </nav>
     </header>
@@ -28,8 +35,8 @@
         <div class="container">
             <h1 class="hero-title">Kyohei Yazawa</h1>
             <p class="hero-tagline">「ないならつくる」</p>
-            <p class="hero-description">Musical Instruments Creator / Software Engineer</p>
-            <p class="hero-theme">2025 Theme: Break comfort zone!</p>
+            <p class="hero-description" data-en="Musical Instruments Creator / Software Engineer" data-ja="Musical Instruments Creator / Software Engineer">Musical Instruments Creator / Software Engineer</p>
+            <p class="hero-theme" data-en="2025 Theme: Break comfort zone!" data-ja="2025年のテーマ: Break comfort zone!">2025年のテーマ: Break comfort zone!</p>
             <div class="hero-links">
                 <a href="https://naitsuku.hatenablog.com/" target="_blank" class="btn">Blog</a>
                 <a href="https://twitter.com/nainara_tsukuru" target="_blank" class="btn btn-outline">X (Twitter)</a>
@@ -40,28 +47,28 @@
     <!-- About Section -->
     <section id="about">
         <div class="container">
-            <h2 class="section-title">About</h2>
+            <h2 class="section-title" data-en="About" data-ja="About">About</h2>
             <div class="about-content">
                 <div class="about-text">
-                    <h3>プロフィール</h3>
-                    <p><strong>現職:</strong> Roland Corporation - ソフトウェアエンジニア</p>
-                    <p>電子楽器の開発と組み込みシステムを専門としています。「存在しないものは自分で作る」というメイカー精神のもと、カスタム電子楽器や様々なハードウェアプロジェクトに取り組んでいます。</p>
+                    <h3 data-en="Profile" data-ja="プロフィール">プロフィール</h3>
+                    <p><strong data-en="Current Position:" data-ja="現職:">現職:</strong> Roland Corporation - <span data-en="Software Engineer" data-ja="ソフトウェアエンジニア">ソフトウェアエンジニア</span></p>
+                    <p data-en="Specializing in electronic musical instrument development and embedded systems. With a maker spirit of 'creating what doesn't exist,' I work on custom electronic instruments and various hardware projects." data-ja="電子楽器の開発と組み込みシステムを専門としています。「存在しないものは自分で作る」というメイカー精神のもと、カスタム電子楽器や様々なハードウェアプロジェクトに取り組んでいます。">電子楽器の開発と組み込みシステムを専門としています。「存在しないものは自分で作る」というメイカー精神のもと、カスタム電子楽器や様々なハードウェアプロジェクトに取り組んでいます。</p>
 
                     <h3>Philosophy</h3>
                     <p class="philosophy">「ないならつくる」(If it doesn't exist, create it)</p>
-                    <p>既製品を購入するのではなく、自分で作ることで学び、成長することを大切にしています。シンプルで軽量、機能性を重視したデザインを心がけています。</p>
+                    <p data-en="Rather than purchasing off-the-shelf products, I value learning and growing by creating things myself. I strive for simple, lightweight, and functionality-focused designs." data-ja="既製品を購入するのではなく、自分で作ることで学び、成長することを大切にしています。シンプルで軽量、機能性を重視したデザインを心がけています。">既製品を購入するのではなく、自分で作ることで学び、成長することを大切にしています。シンプルで軽量、機能性を重視したデザインを心がけています。</p>
                 </div>
                 <div class="about-skills">
                     <h3>Technical Skills</h3>
                     <ul class="skills-list">
-                        <li>組み込みシステム開発</li>
-                        <li>PCB設計 (KiCad)</li>
-                        <li>3Dモデリング (Fusion360)</li>
-                        <li>ファームウェア開発</li>
-                        <li>AVRマイコン</li>
-                        <li>音声処理・FM合成</li>
-                        <li>センサー統合</li>
-                        <li>ハードウェアプロトタイピング</li>
+                        <li data-en="Embedded Systems Development" data-ja="組み込みシステム開発">組み込みシステム開発</li>
+                        <li data-en="PCB Design (KiCad)" data-ja="PCB設計 (KiCad)">PCB設計 (KiCad)</li>
+                        <li data-en="3D Modeling (Fusion360)" data-ja="3Dモデリング (Fusion360)">3Dモデリング (Fusion360)</li>
+                        <li data-en="Firmware Development" data-ja="ファームウェア開発">ファームウェア開発</li>
+                        <li data-en="AVR Microcontrollers" data-ja="AVRマイコン">AVRマイコン</li>
+                        <li data-en="Audio Processing & FM Synthesis" data-ja="音声処理・FM合成">音声処理・FM合成</li>
+                        <li data-en="Sensor Integration" data-ja="センサー統合">センサー統合</li>
+                        <li data-en="Hardware Prototyping" data-ja="ハードウェアプロトタイピング">ハードウェアプロトタイピング</li>
                     </ul>
                 </div>
             </div>
@@ -71,38 +78,38 @@
     <!-- Projects Section -->
     <section id="projects">
         <div class="container">
-            <h2 class="section-title">Featured Project</h2>
+            <h2 class="section-title" data-en="Featured Project" data-ja="Featured Project">Featured Project</h2>
             <div class="project-featured">
                 <div class="project-image">
                     <div class="project-placeholder">YWinth</div>
                 </div>
                 <div class="project-content">
-                    <h3 class="project-title">YWinth - 電子管楽器</h3>
-                    <p class="project-date">2018年12月 - 2021年1月</p>
-                    <p class="project-description">
+                    <h3 class="project-title" data-en="YWinth - Electronic Wind Instrument" data-ja="YWinth - 電子管楽器">YWinth - 電子管楽器</h3>
+                    <p class="project-date" data-en="December 2018 - January 2021" data-ja="2018年12月 - 2021年1月">2018年12月 - 2021年1月</p>
+                    <p class="project-description" data-en="An electronic wind instrument I developed out of my admiration for wind instruments. Shaped like a wind instrument, it produces electronic sounds when you touch the keys and blow into it. Inspired by the AKAI EWI used by T-SQUARE, I created this as a learning project." data-ja="管楽器への憧れから独自に開発した電子管楽器。管楽器のような形状で、鍵盤に触れて息を吹き込むことで電子音を奏でます。T-SQUAREが使用するAKAI EWIにインスパイアされ、学習の一環として制作しました。">
                         管楽器への憧れから独自に開発した電子管楽器。管楽器のような形状で、鍵盤に触れて息を吹き込むことで電子音を奏でます。
                         T-SQUAREが使用するAKAI EWIにインスパイアされ、学習の一環として制作しました。
                     </p>
 
-                    <h4>技術スタック</h4>
+                    <h4 data-en="Tech Stack" data-ja="技術スタック">技術スタック</h4>
                     <ul class="tech-stack">
-                        <li><strong>音源:</strong> Yamaha YMF825 FMシンセサイザーモジュール</li>
-                        <li><strong>マイコン:</strong> Atmel AVR ATmega1284P-AU (8-bit)</li>
-                        <li><strong>ブレスセンサー:</strong> 気圧センサー LPS22HB</li>
-                        <li><strong>鍵盤:</strong> 静電容量式タッチセンサー（RC回路の過渡応答を利用）</li>
-                        <li><strong>設計ツール:</strong> KiCad (基板設計), Fusion360 (3Dモデリング)</li>
+                        <li><strong data-en="Sound Source:" data-ja="音源:">音源:</strong> Yamaha YMF825 <span data-en="FM Synthesizer Module" data-ja="FMシンセサイザーモジュール">FMシンセサイザーモジュール</span></li>
+                        <li><strong data-en="Microcontroller:" data-ja="マイコン:">マイコン:</strong> Atmel AVR ATmega1284P-AU (8-bit)</li>
+                        <li><strong data-en="Breath Sensor:" data-ja="ブレスセンサー:">ブレスセンサー:</strong> <span data-en="Atmospheric Pressure Sensor LPS22HB" data-ja="気圧センサー LPS22HB">気圧センサー LPS22HB</span></li>
+                        <li><strong data-en="Keys:" data-ja="鍵盤:">鍵盤:</strong> <span data-en="Capacitive Touch Sensors (using RC circuit transient response)" data-ja="静電容量式タッチセンサー（RC回路の過渡応答を利用）">静電容量式タッチセンサー（RC回路の過渡応答を利用）</span></li>
+                        <li><strong data-en="Design Tools:" data-ja="設計ツール:">設計ツール:</strong> KiCad (<span data-en="PCB design" data-ja="基板設計">基板設計</span>), Fusion360 (<span data-en="3D modeling" data-ja="3Dモデリング">3Dモデリング</span>)</li>
                     </ul>
 
-                    <h4>成果</h4>
+                    <h4 data-en="Achievements" data-ja="成果">成果</h4>
                     <ul class="achievements">
-                        <li>小川ミニメイカーフェアで展示、好評を得る</li>
-                        <li>ファームウェアと基板データをGitHubでオープンソース公開</li>
-                        <li>音色・運指をカスタマイズ可能なPC用アプリケーションも開発</li>
+                        <li data-en="Exhibited at Ogaki Mini Maker Faire, received positive feedback" data-ja="小川ミニメイカーフェアで展示、好評を得る">小川ミニメイカーフェアで展示、好評を得る</li>
+                        <li data-en="Open-sourced firmware and PCB data on GitHub" data-ja="ファームウェアと基板データをGitHubでオープンソース公開">ファームウェアと基板データをGitHubでオープンソース公開</li>
+                        <li data-en="Developed PC application for customizing timbres and fingerings" data-ja="音色・運指をカスタマイズ可能なPC用アプリケーションも開発">音色・運指をカスタマイズ可能なPC用アプリケーションも開発</li>
                     </ul>
 
                     <div class="project-links">
                         <a href="https://www.youtube.com/watch?v=yLD-crLn37I" target="_blank" class="btn">YouTube Demo</a>
-                        <a href="https://naitsuku.hatenablog.com/entry/2018/12/08/153041" target="_blank" class="btn btn-outline">詳細を読む</a>
+                        <a href="https://naitsuku.hatenablog.com/entry/2018/12/08/153041" target="_blank" class="btn btn-outline" data-en="Read More" data-ja="詳細を読む">詳細を読む</a>
                     </div>
                 </div>
             </div>
@@ -112,38 +119,38 @@
     <!-- Blog Section -->
     <section id="blog">
         <div class="container">
-            <h2 class="section-title">Blog Posts</h2>
+            <h2 class="section-title" data-en="Blog Posts" data-ja="Blog Posts">Blog Posts</h2>
             <div class="blog-grid">
                 <article class="blog-card">
-                    <h3>電子管楽器 YWinthのファームウェア・基板データの公開</h3>
-                    <p class="blog-date">2021年1月10日</p>
-                    <p class="blog-excerpt">YWinthプロジェクトのファームウェアソースコードと基板データを公開しました。</p>
-                    <a href="https://naitsuku.hatenablog.com/" target="_blank" class="read-more">続きを読む →</a>
+                    <h3 data-en="Release of YWinth Firmware and PCB Data" data-ja="電子管楽器 YWinthのファームウェア・基板データの公開">電子管楽器 YWinthのファームウェア・基板データの公開</h3>
+                    <p class="blog-date" data-en="January 10, 2021" data-ja="2021年1月10日">2021年1月10日</p>
+                    <p class="blog-excerpt" data-en="Released the firmware source code and PCB data for the YWinth project." data-ja="YWinthプロジェクトのファームウェアソースコードと基板データを公開しました。">YWinthプロジェクトのファームウェアソースコードと基板データを公開しました。</p>
+                    <a href="https://naitsuku.hatenablog.com/" target="_blank" class="read-more" data-en="Read More →" data-ja="続きを読む →">続きを読む →</a>
                 </article>
 
                 <article class="blog-card">
-                    <h3>たのしい電子管楽器のつくりかた</h3>
-                    <p class="blog-date">2018年12月8日</p>
-                    <p class="blog-excerpt">電子管楽器YWinthの製作過程と動作原理について詳しく解説しています。</p>
-                    <a href="https://naitsuku.hatenablog.com/entry/2018/12/08/153041" target="_blank" class="read-more">続きを読む →</a>
+                    <h3 data-en="How to Make a Fun Electronic Wind Instrument" data-ja="たのしい電子管楽器のつくりかた">たのしい電子管楽器のつくりかた</h3>
+                    <p class="blog-date" data-en="December 8, 2018" data-ja="2018年12月8日">2018年12月8日</p>
+                    <p class="blog-excerpt" data-en="Detailed explanation of the YWinth electronic wind instrument's construction process and operating principles." data-ja="電子管楽器YWinthの製作過程と動作原理について詳しく解説しています。">電子管楽器YWinthの製作過程と動作原理について詳しく解説しています。</p>
+                    <a href="https://naitsuku.hatenablog.com/entry/2018/12/08/153041" target="_blank" class="read-more" data-en="Read More →" data-ja="続きを読む →">続きを読む →</a>
                 </article>
 
                 <article class="blog-card">
-                    <h3>ウェブサイトを始めました。</h3>
-                    <p class="blog-date">2015年12月5日</p>
-                    <p class="blog-excerpt">プロジェクトやソフトウェアを自由に共有するため、個人サイトを開設しました。</p>
-                    <a href="https://naitsuku.hatenablog.com/" target="_blank" class="read-more">続きを読む →</a>
+                    <h3 data-en="Started a Website" data-ja="ウェブサイトを始めました。">ウェブサイトを始めました。</h3>
+                    <p class="blog-date" data-en="December 5, 2015" data-ja="2015年12月5日">2015年12月5日</p>
+                    <p class="blog-excerpt" data-en="Launched a personal site to freely share projects and software." data-ja="プロジェクトやソフトウェアを自由に共有するため、個人サイトを開設しました。">プロジェクトやソフトウェアを自由に共有するため、個人サイトを開設しました。</p>
+                    <a href="https://naitsuku.hatenablog.com/" target="_blank" class="read-more" data-en="Read More →" data-ja="続きを読む →">続きを読む →</a>
                 </article>
 
                 <article class="blog-card">
-                    <h3>Amazonで売られてる安いユニバーサル基板の品質について</h3>
-                    <p class="blog-date">2015年10月4日</p>
-                    <p class="blog-excerpt">安価なユニバーサル基板の品質をレビューしました。</p>
-                    <a href="https://naitsuku.hatenablog.com/" target="_blank" class="read-more">続きを読む →</a>
+                    <h3 data-en="About the Quality of Cheap Universal PCBs Sold on Amazon" data-ja="Amazonで売られてる安いユニバーサル基板の品質について">Amazonで売られてる安いユニバーサル基板の品質について</h3>
+                    <p class="blog-date" data-en="October 4, 2015" data-ja="2015年10月4日">2015年10月4日</p>
+                    <p class="blog-excerpt" data-en="Reviewed the quality of inexpensive universal PCBs." data-ja="安価なユニバーサル基板の品質をレビューしました。">安価なユニバーサル基板の品質をレビューしました。</p>
+                    <a href="https://naitsuku.hatenablog.com/" target="_blank" class="read-more" data-en="Read More →" data-ja="続きを読む →">続きを読む →</a>
                 </article>
             </div>
             <div class="blog-more">
-                <a href="https://naitsuku.hatenablog.com/" target="_blank" class="btn">すべての記事を見る</a>
+                <a href="https://naitsuku.hatenablog.com/" target="_blank" class="btn" data-en="View All Posts" data-ja="すべての記事を見る">すべての記事を見る</a>
             </div>
         </div>
     </section>
@@ -151,7 +158,7 @@
     <!-- Contact Section -->
     <section id="contact">
         <div class="container">
-            <h2 class="section-title">Contact & Links</h2>
+            <h2 class="section-title" data-en="Contact & Links" data-ja="Contact & Links">Contact & Links</h2>
             <div class="contact-links">
                 <a href="https://naitsuku.hatenablog.com/" target="_blank" class="contact-card">
                     <h3>Blog</h3>
@@ -173,7 +180,7 @@
 
                 <a href="https://github.com/naitsuku" target="_blank" class="contact-card">
                     <h3>GitHub</h3>
-                    <p>Open Source Projects</p>
+                    <p data-en="Open Source Projects" data-ja="オープンソースプロジェクト">オープンソースプロジェクト</p>
                     <span class="link-arrow">→</span>
                 </a>
             </div>
