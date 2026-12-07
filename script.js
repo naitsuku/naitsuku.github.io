@@ -1,3 +1,56 @@
+// Render projects from projects.js
+function escapeHtml(str) {
+    return String(str).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+// 日本語・英語の両方を data-ja / data-en に入れる (表示の切り替えは updateLanguage が行う)
+function i18n(tag, obj, className = '') {
+    const cls = className ? ` class="${className}"` : '';
+    return `<${tag}${cls} data-ja="${escapeHtml(obj.ja)}" data-en="${escapeHtml(obj.en)}">${escapeHtml(obj.ja)}</${tag}>`;
+}
+
+function projectCard(p, variant) {
+    const image = p.image
+        ? `<img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title.en)}" loading="lazy" class="${p.imageFit === 'contain' ? 'fit-contain' : ''}">`
+        : `<div class="project-placeholder">${escapeHtml(p.title.en.split(' - ')[0])}</div>`;
+    const tags = (p.tags || []).map(t => `<li>${escapeHtml(t)}</li>`).join('');
+    const links = (p.links || []).map(l =>
+        `<a href="${escapeHtml(l.url)}" target="_blank" rel="noopener" class="btn btn-small${l.primary ? '' : ' btn-outline'}" data-ja="${escapeHtml(l.label.ja)}" data-en="${escapeHtml(l.label.en)}">${escapeHtml(l.label.ja)}</a>`
+    ).join('');
+    return `
+        <article class="project-card ${variant}" data-category="${p.category}">
+            <div class="project-card-image">${image}</div>
+            <div class="project-card-body">
+                ${i18n('p', p.date, 'project-date')}
+                ${i18n('h3', p.title, 'project-title')}
+                ${i18n('p', p.summary, 'project-summary')}
+                <ul class="tag-list">${tags}</ul>
+                <div class="project-links">${links}</div>
+            </div>
+        </article>`;
+}
+
+function renderProjects() {
+    const projects = window.PROJECTS || [];
+    document.getElementById('recent-grid').innerHTML =
+        projects.filter(p => p.recent).map(p => projectCard(p, 'recent')).join('');
+    document.getElementById('project-grid').innerHTML =
+        projects.map(p => projectCard(p, 'compact')).join('');
+}
+
+renderProjects();
+
+// Category filter
+document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b === btn));
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('#project-grid .project-card').forEach(card => {
+            card.hidden = filter !== 'all' && card.dataset.category !== filter;
+        });
+    });
+});
+
 // Smooth scrolling for navigation links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
@@ -50,7 +103,7 @@ const observer = new IntersectionObserver((entries) => {
 }, observerOptions);
 
 // Observe elements for animation
-document.querySelectorAll('.blog-card, .contact-card, .project-featured').forEach(el => {
+document.querySelectorAll('.blog-card, .contact-card, .project-card').forEach(el => {
     el.style.opacity = '0';
     el.style.transform = 'translateY(20px)';
     el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';

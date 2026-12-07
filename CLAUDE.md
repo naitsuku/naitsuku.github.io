@@ -4,27 +4,21 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository Overview
 
-This is a portfolio project for "Naitsuku" (ないならつくる / Kyohei Yazawa). The repository currently contains saved HTML files from external sources:
+Portfolio site for "Naitsuku" (ないならつくる / Kyohei Yazawa), served by GitHub Pages from `main`. Plain HTML/CSS/JS, no build step.
 
-- `ないならつくる.html` - Hatena blog homepage (naitsuku.hatenablog.com)
-- `Kyohei Yazawa | LinkedIn.html` - LinkedIn profile
-- `Naitsuku（@nainara_tsukuru）さん : X.html` - X (Twitter) profile
+- `index.html` — page layout (hero, about, recent, projects, blog, contact)
+- `projects.js` — project list (`window.PROJECTS`). Add or edit projects here; `script.js` renders the Recent and Projects sections from it
+- `script.js` — project rendering, category filter, scroll effects, JP/EN toggle
+- `style.css` — styles
 
-These files serve as reference materials for building a personal portfolio website.
+## Bilingual text
 
-## Project Status
+Every visible string carries `data-ja` and `data-en`; `updateLanguage()` swaps `textContent`. Project entries give `{ ja, en }` for date, title, summary and link labels.
 
-This is a fresh repository with no build system or web framework currently implemented. When developing the portfolio:
+## Reference files
 
-1. Determine the appropriate tech stack based on user requirements (static site generator, React, vanilla HTML/CSS/JS, etc.)
-2. Extract relevant content from the saved HTML files to populate the portfolio
-3. Create a clean, modern portfolio design that showcases the work and profile information
+The saved pages `ないならつくる.html` (blog), `Kyohei Yazawa | LinkedIn.html` and the X profile are kept locally for reference and are gitignored.
 
-## Architecture Notes
+## Checking locally
 
-The saved HTML files contain biographical and project information in Japanese. Key information to extract:
-- Profile data (name, bio, social links)
-- Project listings and descriptions
-- Any blog posts or articles to feature
-
-When building the portfolio site, maintain bilingual support (Japanese and English) as indicated by the blog's language settings.
+`python3 -m http.server` in this folder, then open http://localhost:8000/
