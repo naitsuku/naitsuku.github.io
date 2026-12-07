@@ -13,7 +13,33 @@
     --bg-color: #ffffff;
     --bg-light: #f8f9fa;
     --border-color: #e0e0e0;
+    --accent-hover: var(--accent-hover);
+    --card-bg: #ffffff;
+    --header-bg: rgba(255, 255, 255, 0.95);
+    --footer-bg: #2c3e50;
+    --shadow: var(--shadow);
+    --shadow-hover: var(--shadow-hover);
     --transition: all 0.3s ease;
+    color-scheme: light dark;
+}
+
+/* ダークモード: OS (システム設定) の外観に合わせて自動で切り替わる */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary-color: #e8eef5;
+        --accent-color: #4da3e0;
+        --text-color: #d9dde2;
+        --text-light: #9aa3ad;
+        --bg-color: #121417;
+        --bg-light: #1a1e23;
+        --border-color: #2f353c;
+        --accent-hover: #3a8fcc;
+        --card-bg: #20252b;
+        --header-bg: rgba(18, 20, 23, 0.9);
+        --footer-bg: #0b0d0f;
+        --shadow: rgba(0, 0, 0, 0.4);
+        --shadow-hover: rgba(0, 0, 0, 0.6);
+    }
 }
 
 body {
@@ -37,7 +63,7 @@ header {
     top: 0;
     z-index: 100;
     backdrop-filter: blur(10px);
-    background-color: rgba(255, 255, 255, 0.95);
+    background-color: var(--header-bg);
 }
 
 .nav-container {
@@ -173,9 +199,9 @@ header {
 }
 
 .btn:hover {
-    background-color: #2980b9;
+    background-color: var(--accent-hover);
     transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 8px var(--shadow-hover);
 }
 
 .btn-outline {
@@ -265,7 +291,7 @@ section:nth-child(even) {
 }
 
 .filter-btn {
-    background: var(--bg-color);
+    background: var(--card-bg);
     border: 2px solid var(--border-color);
     border-radius: 20px;
     padding: 0.4rem 1rem;
@@ -290,15 +316,15 @@ section:nth-child(even) {
 .project-card {
     display: flex;
     flex-direction: column;
-    background-color: var(--bg-color);
+    background-color: var(--card-bg);
     border-radius: 10px;
     overflow: hidden;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 2px 10px var(--shadow);
     transition: var(--transition);
 }
 
 .project-card:hover {
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 20px var(--shadow-hover);
 }
 
 .project-card[hidden] {
@@ -380,7 +406,7 @@ section:nth-child(even) {
 .project-placeholder {
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, var(--accent-color) 0%, #2980b9 100%);
+    background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-hover) 100%);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -450,16 +476,16 @@ section:nth-child(even) {
 }
 
 .blog-card {
-    background-color: var(--bg-color);
+    background-color: var(--card-bg);
     padding: 1.5rem;
     border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 2px 10px var(--shadow);
     transition: var(--transition);
 }
 
 .blog-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 20px var(--shadow-hover);
 }
 
 .blog-card h3 {
@@ -487,7 +513,7 @@ section:nth-child(even) {
 }
 
 .read-more:hover {
-    color: #2980b9;
+    color: var(--accent-hover);
 }
 
 .blog-more {
@@ -504,10 +530,10 @@ section:nth-child(even) {
 }
 
 .contact-card {
-    background-color: var(--bg-color);
+    background-color: var(--card-bg);
     padding: 2rem;
     border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 2px 10px var(--shadow);
     text-decoration: none;
     color: var(--text-color);
     transition: var(--transition);
@@ -516,7 +542,7 @@ section:nth-child(even) {
 
 .contact-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 20px var(--shadow-hover);
 }
 
 .contact-card h3 {
@@ -539,7 +565,7 @@ section:nth-child(even) {
 
 /* Footer */
 footer {
-    background-color: var(--primary-color);
+    background-color: var(--footer-bg);
     color: white;
     text-align: center;
     padding: 2rem 0;
